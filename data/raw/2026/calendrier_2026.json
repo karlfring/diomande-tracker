@@ -2,6 +2,40 @@
  "domicile": [
   {
    "awayTeam": {
+    "id": 451814,
+    "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+    "name": "Atlético Madrid"
+   },
+   "country": {
+    "code": "ES",
+    "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
+    "name": "Spain"
+   },
+   "date": "2027-04-04T15:00:00.000Z",
+   "homeTeam": {
+    "id": 461175,
+    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+    "name": "Real Madrid"
+   },
+   "id": 1336607765,
+   "league": {
+    "id": 119924,
+    "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+    "name": "La Liga",
+    "season": 2026
+   },
+   "round": "Regular Season - 30",
+   "state": {
+    "clock": null,
+    "description": "Not started",
+    "score": {
+     "current": null,
+     "penalties": null
+    }
+   }
+  },
+  {
+   "awayTeam": {
     "id": 460324,
     "logo": "https://highlightly.net/soccer/images/teams/460324.png",
     "name": "Espanyol"
@@ -1048,10 +1082,10 @@
    },
    "round": "Regular Season - 23",
    "state": {
-    "clock": null,
-    "description": "Not started",
+    "clock": 90,
+    "description": "Finished",
     "score": {
-     "current": null,
+     "current": "0 - 4",
      "penalties": null
     }
    }

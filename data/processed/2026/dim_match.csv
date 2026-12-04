@@ -23,7 +23,7 @@ match_id,club,date_utc,statut_match,saison,competition_id,competition,officiel,j
 1336463095,Real Madrid,2026-11-21T20:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 13,True,458622,Celta de Vigo,2.0,1.0,V
 1391994249,Real Madrid,2026-11-24T20:00:00.000Z,Finished,2026,2486,UEFA Champions League,True,League Stage - 5,True,168431,PSV Eindhoven,5.0,1.0,V
 1336470754,Real Madrid,2026-11-28T20:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 14,True,462026,Alavés,1.0,2.0,D
-1336548195,Real Madrid,2026-12-02T18:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 23,False,467132,Real Sociedad,,,
+1336548195,Real Madrid,2026-12-02T18:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 23,False,467132,Real Sociedad,4.0,0.0,V
 1336474158,Real Madrid,2026-12-06T15:15:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 15,False,452665,Athletic Club,,,
 1391904894,Real Madrid,2026-12-09T20:00:00.000Z,Not started,2026,2486,UEFA Champions League,True,League Stage - 6,False,36526,Arsenal,,,
 1336487774,Real Madrid,2026-12-13T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 16,True,619461,Osasuna,,,
@@ -42,3 +42,4 @@ match_id,club,date_utc,statut_match,saison,competition_id,competition,officiel,j
 1336583086,Real Madrid,2027-03-07T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 27,False,454367,Villarreal,,,
 1336591596,Real Madrid,2027-03-14T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 28,True,460324,Espanyol,,,
 1336593298,Real Madrid,2027-03-21T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 29,False,458622,Celta de Vigo,,,
+1336607765,Real Madrid,2027-04-04T15:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 30,True,451814,Atlético Madrid,,,
