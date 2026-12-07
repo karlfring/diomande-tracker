@@ -995,6 +995,40 @@
     "name": "Real Madrid"
    },
    "country": {
+    "code": "ES",
+    "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
+    "name": "Spain"
+   },
+   "date": "2026-12-17T20:00:00.000Z",
+   "homeTeam": {
+    "id": 8286120,
+    "logo": "https://highlightly.net/soccer/images/teams/8286120.png",
+    "name": "Real Ávila"
+   },
+   "id": 1407874760,
+   "league": {
+    "id": 122477,
+    "logo": "https://highlightly.net/soccer/images/leagues/122477.png",
+    "name": "Copa del Rey",
+    "season": 2026
+   },
+   "round": "Round of 32",
+   "state": {
+    "clock": null,
+    "description": "Not started",
+    "score": {
+     "current": null,
+     "penalties": null
+    }
+   }
+  },
+  {
+   "awayTeam": {
+    "id": 461175,
+    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+    "name": "Real Madrid"
+   },
+   "country": {
     "code": "World",
     "logo": "https://highlightly.net/soccer/images/countries/World.png",
     "name": "World"
@@ -1048,10 +1082,10 @@
    },
    "round": "Regular Season - 15",
    "state": {
-    "clock": null,
-    "description": "Not started",
+    "clock": 90,
+    "description": "Finished",
     "score": {
-     "current": null,
+     "current": "1 - 1",
      "penalties": null
     }
    }
