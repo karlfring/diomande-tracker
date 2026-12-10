@@ -249,7 +249,7 @@
     "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
     "name": "Spain"
    },
-   "date": "2027-01-03T16:00:00.000Z",
+   "date": "2027-01-03T15:15:00.000Z",
    "homeTeam": {
     "id": 461175,
     "logo": "https://highlightly.net/soccer/images/teams/461175.png",
@@ -283,7 +283,7 @@
     "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
     "name": "Spain"
    },
-   "date": "2026-12-13T16:00:00.000Z",
+   "date": "2026-12-13T20:00:00.000Z",
    "homeTeam": {
     "id": 461175,
     "logo": "https://highlightly.net/soccer/images/teams/461175.png",
@@ -727,6 +727,40 @@
     "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
     "name": "Spain"
    },
+   "date": "2027-04-11T15:00:00.000Z",
+   "homeTeam": {
+    "id": 619461,
+    "logo": "https://highlightly.net/soccer/images/teams/619461.png",
+    "name": "Osasuna"
+   },
+   "id": 1336612871,
+   "league": {
+    "id": 119924,
+    "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+    "name": "La Liga",
+    "season": 2026
+   },
+   "round": "Regular Season - 31",
+   "state": {
+    "clock": null,
+    "description": "Not started",
+    "score": {
+     "current": null,
+     "penalties": null
+    }
+   }
+  },
+  {
+   "awayTeam": {
+    "id": 461175,
+    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+    "name": "Real Madrid"
+   },
+   "country": {
+    "code": "ES",
+    "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
+    "name": "Spain"
+   },
    "date": "2027-03-21T16:00:00.000Z",
    "homeTeam": {
     "id": 458622,
@@ -965,7 +999,7 @@
     "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
     "name": "Spain"
    },
-   "date": "2026-12-20T16:00:00.000Z",
+   "date": "2026-12-20T20:00:00.000Z",
    "homeTeam": {
     "id": 463728,
     "logo": "https://highlightly.net/soccer/images/teams/463728.png",
@@ -1048,10 +1082,10 @@
    },
    "round": "League Stage - 6",
    "state": {
-    "clock": null,
-    "description": "Not started",
+    "clock": 90,
+    "description": "Finished",
     "score": {
-     "current": null,
+     "current": "2 - 4",
      "penalties": null
     }
    }

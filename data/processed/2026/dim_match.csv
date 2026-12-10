@@ -25,11 +25,11 @@ match_id,club,date_utc,statut_match,saison,competition_id,competition,officiel,j
 1336470754,Real Madrid,2026-11-28T20:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 14,True,462026,Alavés,1.0,2.0,D
 1336548195,Real Madrid,2026-12-02T18:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 23,False,467132,Real Sociedad,4.0,0.0,V
 1336474158,Real Madrid,2026-12-06T15:15:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 15,False,452665,Athletic Club,1.0,1.0,N
-1391904894,Real Madrid,2026-12-09T20:00:00.000Z,Not started,2026,2486,UEFA Champions League,True,League Stage - 6,False,36526,Arsenal,,,
-1336487774,Real Madrid,2026-12-13T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 16,True,619461,Osasuna,,,
+1391904894,Real Madrid,2026-12-09T20:00:00.000Z,Finished,2026,2486,UEFA Champions League,True,League Stage - 6,False,36526,Arsenal,4.0,2.0,V
+1336487774,Real Madrid,2026-12-13T20:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 16,True,619461,Osasuna,,,
 1407874760,Real Madrid,2026-12-17T20:00:00.000Z,Not started,2026,122477,Copa del Rey,True,Round of 32,False,8286120,Real Ávila,,,
-1336493731,Real Madrid,2026-12-20T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 17,False,463728,Deportivo La Coruña,,,
-1336504794,Real Madrid,2027-01-03T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 18,True,465430,Getafe,,,
+1336493731,Real Madrid,2026-12-20T20:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 17,False,463728,Deportivo La Coruña,,,
+1336504794,Real Madrid,2027-01-03T15:15:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 18,True,465430,Getafe,,,
 1336513304,Real Madrid,2027-01-10T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 19,True,459473,Levante,,,
 1336520963,Real Madrid,2027-01-17T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 20,False,456069,Malaga,,,
 1391995951,Real Madrid,2027-01-19T20:00:00.000Z,Not started,2026,2486,UEFA Champions League,True,League Stage - 7,True,873910,LASK Linz,,,
@@ -44,3 +44,4 @@ match_id,club,date_utc,statut_match,saison,competition_id,competition,officiel,j
 1336591596,Real Madrid,2027-03-14T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 28,True,460324,Espanyol,,,
 1336593298,Real Madrid,2027-03-21T16:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 29,False,458622,Celta de Vigo,,,
 1336607765,Real Madrid,2027-04-04T15:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 30,True,451814,Atlético Madrid,,,
+1336612871,Real Madrid,2027-04-11T15:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 31,False,619461,Osasuna,,,
