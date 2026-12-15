@@ -26,7 +26,7 @@ match_id,club,date_utc,statut_match,saison,competition_id,competition,officiel,j
 1336548195,Real Madrid,2026-12-02T18:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 23,False,467132,Real Sociedad,4.0,0.0,V
 1336474158,Real Madrid,2026-12-06T15:15:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 15,False,452665,Athletic Club,1.0,1.0,N
 1391904894,Real Madrid,2026-12-09T20:00:00.000Z,Finished,2026,2486,UEFA Champions League,True,League Stage - 6,False,36526,Arsenal,4.0,2.0,V
-1336487774,Real Madrid,2026-12-13T20:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 16,True,619461,Osasuna,,,
+1336487774,Real Madrid,2026-12-13T20:00:00.000Z,Finished,2026,119924,La Liga,True,Regular Season - 16,True,619461,Osasuna,5.0,0.0,V
 1407874760,Real Madrid,2026-12-17T20:00:00.000Z,Not started,2026,122477,Copa del Rey,True,Round of 32,False,8286120,Real Ávila,,,
 1336493731,Real Madrid,2026-12-20T20:00:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 17,False,463728,Deportivo La Coruña,,,
 1336504794,Real Madrid,2027-01-03T15:15:00.000Z,Not started,2026,119924,La Liga,True,Regular Season - 18,True,465430,Getafe,,,
