@@ -2,6 +2,40 @@
  "domicile": [
   {
    "awayTeam": {
+    "id": 679031,
+    "logo": "https://highlightly.net/soccer/images/teams/679031.png",
+    "name": "Elche"
+   },
+   "country": {
+    "code": "ES",
+    "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
+    "name": "Spain"
+   },
+   "date": "2027-04-21T15:00:00.000Z",
+   "homeTeam": {
+    "id": 461175,
+    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+    "name": "Real Madrid"
+   },
+   "id": 1336631593,
+   "league": {
+    "id": 119924,
+    "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+    "name": "La Liga",
+    "season": 2026
+   },
+   "round": "Regular Season - 33",
+   "state": {
+    "clock": null,
+    "description": "Not started",
+    "score": {
+     "current": null,
+     "penalties": null
+    }
+   }
+  },
+  {
+   "awayTeam": {
     "id": 451814,
     "logo": "https://highlightly.net/soccer/images/teams/451814.png",
     "name": "Atlético Madrid"
@@ -1033,6 +1067,40 @@
     "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
     "name": "Spain"
    },
+   "date": "2027-01-06T20:00:00.000Z",
+   "homeTeam": {
+    "id": 505427,
+    "logo": "https://highlightly.net/soccer/images/teams/505427.png",
+    "name": "Europa Fc"
+   },
+   "id": 1412564621,
+   "league": {
+    "id": 122477,
+    "logo": "https://highlightly.net/soccer/images/leagues/122477.png",
+    "name": "Copa del Rey",
+    "season": 2026
+   },
+   "round": "Round of 16",
+   "state": {
+    "clock": null,
+    "description": "Not started",
+    "score": {
+     "current": null,
+     "penalties": null
+    }
+   }
+  },
+  {
+   "awayTeam": {
+    "id": 461175,
+    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+    "name": "Real Madrid"
+   },
+   "country": {
+    "code": "ES",
+    "logo": "https://highlightly.net/soccer/images/countries/ES.svg",
+    "name": "Spain"
+   },
    "date": "2026-12-20T20:00:00.000Z",
    "homeTeam": {
     "id": 463728,
@@ -1048,10 +1116,10 @@
    },
    "round": "Regular Season - 17",
    "state": {
-    "clock": null,
-    "description": "Not started",
+    "clock": 90,
+    "description": "Finished",
     "score": {
-     "current": null,
+     "current": "0 - 3",
      "penalties": null
     }
    }
@@ -1082,10 +1150,10 @@
    },
    "round": "Round of 32",
    "state": {
-    "clock": null,
-    "description": "Not started",
+    "clock": 90,
+    "description": "Finished",
     "score": {
-     "current": null,
+     "current": "1 - 3",
      "penalties": null
     }
    }

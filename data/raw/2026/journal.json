@@ -113,6 +113,13 @@
  },
  {
   "box_score_vide": false,
+  "fichier": "matchs/1336493731.json",
+  "ingere_le": "2026-12-21T15:49:20+00:00",
+  "match_id": 1336493731,
+  "sha256": "42329437d515e1ff6f8ba88716745f9093145ac8f4be0d78a4034af70046f048"
+ },
+ {
+  "box_score_vide": false,
   "fichier": "matchs/1336548195.json",
   "ingere_le": "2026-12-04T06:43:31+00:00",
   "match_id": 1336548195,
@@ -159,5 +166,12 @@
   "ingere_le": "2026-10-26T13:19:34+00:00",
   "match_id": 1391995100,
   "sha256": "147a90d257bbc9aa1f3ee48ee02cd2e26df973e6d0413e9d2716381ade9a97d8"
+ },
+ {
+  "box_score_vide": false,
+  "fichier": "matchs/1407874760.json",
+  "ingere_le": "2026-12-21T15:49:20+00:00",
+  "match_id": 1407874760,
+  "sha256": "731a12606e4162e2195e0df4065a88797aaa1d77f6076c2eded9a328617268be"
  }
 ]
