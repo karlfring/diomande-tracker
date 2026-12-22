@@ -44,7 +44,7 @@ python src/ingest.py --hors-ligne        # reconstruit les tables depuis l'archi
 python src/comparaison.py                # comparaison : reprend la collecte dans la limite du quota
 python src/comparaison.py --hors-ligne   # comparaison : tables et export depuis l'archive
 
-python -m pytest tests/ -q               # 24 tests du suivi et 9 de la comparaison, sans réseau
+python -m pytest tests/ -q               # 49 tests, sans réseau
 ```
 
 ## Fonctionnement
